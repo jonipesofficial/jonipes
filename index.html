@@ -1,1 +1,304 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JONI PES Official</title>
 
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+background:#070b14;
+color:white;
+}
+
+header{
+background:linear-gradient(90deg,#001a33,#003366,#001a33);
+padding:15px 50px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:sticky;
+top:0;
+z-index:999;
+border-bottom:2px solid #00bfff;
+}
+
+.logo{
+font-size:28px;
+font-weight:bold;
+color:#00bfff;
+text-shadow:0 0 15px #00bfff;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:20px;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#00bfff;
+}
+
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+background:
+linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.7)),
+url('logo.png');
+background-size:contain;
+background-repeat:no-repeat;
+background-position:center;
+}
+
+.hero h1{
+font-size:70px;
+color:#00bfff;
+text-shadow:0 0 20px #00bfff;
+}
+
+.hero p{
+margin-top:20px;
+font-size:22px;
+color:#ddd;
+}
+
+.btn{
+display:inline-block;
+margin-top:25px;
+padding:15px 35px;
+background:#00bfff;
+color:white;
+text-decoration:none;
+border-radius:10px;
+font-weight:bold;
+box-shadow:0 0 20px #00bfff;
+}
+
+.section{
+padding:80px 10%;
+}
+
+.section-title{
+font-size:40px;
+text-align:center;
+margin-bottom:40px;
+color:#00bfff;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.card{
+background:#101826;
+padding:25px;
+border-radius:15px;
+border:1px solid #00bfff50;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 20px #00bfff;
+}
+
+.card h3{
+margin-bottom:10px;
+color:#00bfff;
+}
+
+.store-item{
+background:#101826;
+padding:20px;
+border-radius:15px;
+text-align:center;
+}
+
+.store-item img{
+width:100%;
+border-radius:10px;
+}
+
+.price{
+font-size:22px;
+margin:10px 0;
+color:#00ff99;
+}
+
+.buy{
+background:#00bfff;
+padding:10px 20px;
+border:none;
+border-radius:10px;
+color:white;
+cursor:pointer;
+}
+
+footer{
+text-align:center;
+padding:30px;
+background:#000;
+border-top:1px solid #00bfff;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">JONI PES</div>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#news">News</a>
+<a href="#video">Video</a>
+<a href="#store">Store</a>
+<a href="#community">Community</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+<section class="hero" id="home">
+
+<h1>JONI PES</h1>
+
+<p>Official Gaming Community & eFootball Content Creator</p>
+
+<a href="#" class="btn">Subscribe Now</a>
+
+</section>
+
+<section class="section" id="news">
+
+<h2 class="section-title">Latest News</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Update Channel</h3>
+<p>Informasi terbaru dari channel JONI PES.</p>
+</div>
+
+<div class="card">
+<h3>Live Streaming</h3>
+<p>Jadwal live streaming mingguan.</p>
+</div>
+
+<div class="card">
+<h3>Tournament</h3>
+<p>Info turnamen eFootball terbaru.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="section" id="video">
+
+<h2 class="section-title">Featured Video</h2>
+
+<center>
+
+<iframe width="90%" height="500"
+src="https://www.youtube.com/embed/"
+allowfullscreen>
+</iframe>
+
+</center>
+
+</section>
+
+<section class="section" id="store">
+
+<h2 class="section-title">JONI PES STORE</h2>
+
+<div class="cards">
+
+<div class="store-item">
+<h3>Akun eFootball</h3>
+<p class="price">Rp 50.000</p>
+<button class="buy">Beli</button>
+</div>
+
+<div class="store-item">
+<h3>Coaching</h3>
+<p class="price">Rp 25.000</p>
+<button class="buy">Beli</button>
+</div>
+
+<div class="store-item">
+<h3>Premium Membership</h3>
+<p class="price">Rp 15.000</p>
+<button class="buy">Beli</button>
+</div>
+
+</div>
+
+</section>
+
+<section class="section" id="community">
+
+<h2 class="section-title">Community</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>WhatsApp</h3>
+<p>Gabung komunitas resmi.</p>
+</div>
+
+<div class="card">
+<h3>Discord</h3>
+<p>Diskusi dan mabar bersama.</p>
+</div>
+
+<div class="card">
+<h3>Telegram</h3>
+<p>Info update tercepat.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="section" id="contact">
+
+<h2 class="section-title">Contact</h2>
+
+<div class="card">
+
+<p>Email : yourmail@gmail.com</p>
+<p>YouTube : JONI PES</p>
+<p>Facebook : JONI PES</p>
+
+</div>
+
+</section>
+
+<footer>
+
+© 2026 JONI PES Official Website
+
+</footer>
+
+</body>
+</html>
