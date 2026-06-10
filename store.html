@@ -1,0 +1,239 @@
+<!DOCTYPE html><html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JONI PES STORE</title><style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#070b14;
+color:white;
+}
+
+header{
+background:linear-gradient(90deg,#001a33,#003366,#001a33);
+padding:15px 50px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+border-bottom:2px solid #00bfff;
+}
+
+.logo{
+font-size:28px;
+font-weight:bold;
+color:#00bfff;
+text-shadow:0 0 15px #00bfff;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:20px;
+}
+
+nav a:hover{
+color:#00bfff;
+}
+
+.hero{
+padding:60px 20px;
+text-align:center;
+}
+
+.hero h1{
+font-size:55px;
+color:#00bfff;
+text-shadow:0 0 20px #00bfff;
+}
+
+.hero p{
+margin-top:10px;
+color:#ccc;
+}
+
+.products{
+padding:40px;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.product{
+background:#101826;
+padding:20px;
+border-radius:15px;
+border:1px solid #00bfff50;
+text-align:center;
+transition:.3s;
+}
+
+.product:hover{
+transform:translateY(-5px);
+box-shadow:0 0 20px #00bfff;
+}
+
+.product img{
+width:100%;
+border-radius:10px;
+}
+
+.product h3{
+margin-top:15px;
+color:#00bfff;
+}
+
+.price{
+font-size:22px;
+margin:10px 0;
+color:#00ff99;
+}
+
+button{
+background:#00bfff;
+color:white;
+border:none;
+padding:12px 25px;
+border-radius:10px;
+cursor:pointer;
+}
+
+button:hover{
+opacity:.8;
+}
+
+.cart{
+margin:40px;
+background:#101826;
+padding:25px;
+border-radius:15px;
+border:1px solid #00bfff50;
+}
+
+.cart h2{
+color:#00bfff;
+margin-bottom:15px;
+}
+
+#cartItems p{
+margin:5px 0;
+}
+
+#total{
+margin-top:15px;
+color:#00ff99;
+}
+
+.checkout{
+margin-top:20px;
+}
+
+.checkout a{
+display:inline-block;
+background:#25D366;
+color:white;
+text-decoration:none;
+padding:12px 25px;
+border-radius:10px;
+}
+
+footer{
+text-align:center;
+padding:30px;
+background:#000;
+border-top:1px solid #00bfff;
+margin-top:40px;
+}
+
+@media(max-width:768px){
+
+header{
+padding:15px;
+flex-direction:column;
+}
+
+nav{
+margin-top:10px;
+}
+
+.hero h1{
+font-size:40px;
+}
+
+.products{
+padding:20px;
+}
+
+.cart{
+margin:20px;
+}
+
+}
+
+</style></head><body><header><div class="logo">JONI PES STORE</div><nav>
+<a href="index.html">Home</a>
+</nav></header><section class="hero"><h1>JONI PES STORE</h1><p>Pilih produk favoritmu</p></section><div class="products"><div class="product">
+<img src="https://via.placeholder.com/300x200">
+<h3>Produk 1</h3>
+<p>Deskripsi produk.</p>
+<div class="price">Rp 100.000</div>
+<button onclick="addCart('Produk 1',100000)">Tambah</button>
+</div><div class="product">
+<img src="https://via.placeholder.com/300x200">
+<h3>Produk 2</h3>
+<p>Deskripsi produk.</p>
+<div class="price">Rp 50.000</div>
+<button onclick="addCart('Produk 2',50000)">Tambah</button>
+</div><div class="product">
+<img src="https://via.placeholder.com/300x200">
+<h3>Produk 3</h3>
+<p>Deskripsi produk.</p>
+<div class="price">Rp 25.000</div>
+<button onclick="addCart('Produk 3',25000)">Tambah</button>
+</div><div class="product">
+<img src="https://via.placeholder.com/300x200">
+<h3>Produk 4</h3>
+<p>Deskripsi produk.</p>
+<div class="price">Rp 75.000</div>
+<button onclick="addCart('Produk 4',75000)">Tambah</button>
+</div></div><div class="cart"><h2>Keranjang Belanja</h2><div id="cartItems">
+Belum ada produk.
+</div><h3 id="total">
+Total: Rp 0
+</h3><div class="checkout">
+<a href="https://wa.me/6285954673607" target="_blank">
+Checkout via WhatsApp
+</a>
+</div></div><footer>© 2026 JONI PES STORE
+
+</footer><script>
+
+let total = 0;
+
+function addCart(name,price){
+
+const cart =
+document.getElementById("cartItems");
+
+if(cart.innerHTML==="Belum ada produk."){
+cart.innerHTML="";
+}
+
+cart.innerHTML +=
+"<p>"+name+" - Rp "+price.toLocaleString('id-ID')+"</p>";
+
+total += price;
+
+document.getElementById("total").innerHTML =
+"Total: Rp "+total.toLocaleString('id-ID');
+
+}
+
+</script></body>
+</html>
